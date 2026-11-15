@@ -5,7 +5,6 @@ A lightweight 2D Astro experiment: zoom into a circular portfolio and travel aro
 ## Development
 
 ```powershell
-cd "C:\Users\evgen\work-and-study\portfolio\simple-portfolio"
 npm install
 npm run dev
 ```
