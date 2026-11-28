@@ -1264,6 +1264,39 @@ const groupSlots = [0];
       if (entered !== root.classList.contains('has-entered')) root.classList.toggle('has-entered', entered);
     });
 
+    // Analytics (Umami): which screens people stay on, which cases they open, which links they leave by
+    const track = (name: string, data?: Record<string, string>) => {
+      (window as unknown as { umami?: { track: (n: string, d?: object) => void } }).umami?.track(name, data);
+    };
+    const screenNames = [...(sourceCycle?.querySelectorAll<HTMLElement>('[data-screen]') ?? [])].map((screen, index) =>
+      index === 0 ? 'hero' : index === count - 1 ? 'contact' : screen.dataset.case ?? `screen-${index}`);
+    const seen = new Set<string>();
+    let shown = -1;
+    let shownSince = 0;
+    gsap.ticker.add((time) => {
+      if (!ready || flying) return;
+      const index = modulo(Math.round(position), count);
+      if (index !== shown) { shown = index; shownSince = time; return; }
+      // counted once per visit, after the screen has been on for 1.5 s (not while scrolling past)
+      const name = screenNames[index];
+      if (name && !seen.has(name) && time - shownSince > 1.5) { seen.add(name); track('view-screen', { screen: name }); }
+    });
+    root.addEventListener('click', (event) => {
+      const target = event.target as HTMLElement;
+      const screen = target.closest<HTMLElement>('.screen');
+      const place = screen?.closest('.detail-screen') ? 'detail' : screenNames[Number(screen?.dataset.screen)] ?? 'site';
+      if (target.closest('[data-go-works]')) track('go-to-works');
+      else if (target.closest('[data-go-contact]')) track('contact-me');
+      else if (target.closest('[data-case-more]')) track('open-case', { case: screen?.dataset.case ?? place });
+      else {
+        const link = target.closest<HTMLAnchorElement>('a[href]');
+        if (!link) return;
+        const label = link.querySelector('.contact__label')?.textContent?.trim();
+        if (label) track('contact-link', { link: label });
+        else track('outbound', { url: link.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), from: place });
+      }
+    });
+
     gsap.ticker.add(tickSky);
   }
 </script>

@@ -11,6 +11,9 @@ const description =
 // The OG image is added later: drop it into public/og-image.png (1200 x 630) and the tags appear on the next build.
 const ogImage = existsSync('public/og-image.png') ? new URL('/og-image.png', site).href : null;
 
+// Umami Cloud website ID (cloud.umami.is → Websites → Edit); empty = no Umami script
+const umamiId = '18ed0ae3-8822-471e-8077-66550e601418';
+
 const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
@@ -68,6 +71,10 @@ const person = {
         <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
         <script is:inline defer src="/_vercel/insights/script.js"></script>
       </>
+    )}
+    {/* Umami: cookieless visits, referrers, time on site and the custom events from RingExperience */}
+    {import.meta.env.PROD && umamiId && (
+      <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={umamiId} data-domains="yevhen-chumak.vercel.app"></script>
     )}
   </head>
   <body>
