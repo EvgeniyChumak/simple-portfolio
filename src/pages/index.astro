@@ -65,13 +65,6 @@ const person = {
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
     <link rel="preload" as="image" href="/hero-sky.webp" fetchpriority="high" />
 
-    {/* Vercel Web Analytics: cookieless page views, served by Vercel itself (only in production builds) */}
-    {import.meta.env.PROD && (
-      <>
-        <script is:inline>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
-        <script is:inline defer src="/_vercel/insights/script.js"></script>
-      </>
-    )}
     {/* Umami: cookieless visits, referrers, time on site and the custom events from RingExperience */}
     {import.meta.env.PROD && umamiId && (
       <script is:inline defer src="https://cloud.umami.is/script.js" data-website-id={umamiId} data-domains="yevhen-chumak.vercel.app"></script>
