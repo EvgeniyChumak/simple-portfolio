@@ -32,6 +32,245 @@ export interface CaseData {
 
 export const cases: CaseData[] = [
   {
+    "id": "beste-bau",
+    "title": "Beste Bau — Real Estate Platform",
+    "subtitle": "A real estate website built from scratch in Webflow, with structured CMS listings, property filtering, GSAP interactions and technical SEO.",
+    "tags": [
+      "Webflow",
+      "CMS listings",
+      "Property filtering",
+      "GSAP",
+      "Multi-step forms",
+      "SEO"
+    ],
+    "description": "Built a real estate website from scratch with a structured CMS for property listings, advanced property filtering, GSAP interactions, multi-step forms, technical SEO and pre-launch optimization.",
+    "liveUrl": "https://www.bestebau.de/",
+    "metrics": [],
+    "blocks": [
+      {
+        "title": "Overview",
+        "paragraphs": [
+          "I built the website from scratch based on the provided design and was responsible for the full technical implementation.",
+          "The project combines CMS structures for property listings, property filtering, custom animations, multi-step forms, technical SEO and pre-launch preparation."
+        ]
+      },
+      {
+        "title": "CMS Architecture",
+        "paragraphs": [
+          "I worked with multiple CMS collections and structured content systems for property listings and other dynamic content.",
+          "I was responsible for building and maintaining the CMS architecture required for the real estate data and its relationships."
+        ]
+      },
+      {
+        "title": "Property Filtering",
+        "paragraphs": [
+          "I implemented advanced property filtering using Finsweet Filters across the real estate interfaces."
+        ]
+      },
+      {
+        "title": "Motion & Interactions",
+        "paragraphs": [
+          "I implemented GSAP interactions including:"
+        ],
+        "items": [
+          "navbar animations",
+          "scroll-based transitions",
+          "color changes",
+          "reveal animations",
+          "interface transitions"
+        ]
+      },
+      {
+        "title": "Forms",
+        "paragraphs": [
+          "I also implemented multi-step forms for lead generation and project inquiries."
+        ]
+      },
+      {
+        "title": "Technical SEO",
+        "paragraphs": [
+          "I handled technical SEO work including:"
+        ],
+        "items": [
+          "structured data",
+          "canonical URLs",
+          "redirects",
+          "metadata",
+          "sitemap setup",
+          "semantic HTML",
+          "alt text",
+          "technical cleanup"
+        ]
+      },
+      {
+        "title": "Performance & Pre-launch",
+        "paragraphs": [
+          "I worked on performance optimization and technical pre-launch preparation, including asset, script and page-load optimization."
+        ]
+      }
+    ],
+    "images": [
+      { "main": "/cases/beste-bau/main-0.webp", "thumb": "/cases/beste-bau/thumb-0.webp" },
+      { "main": "/cases/beste-bau/main-1.webp", "thumb": "/cases/beste-bau/thumb-1.webp" },
+      { "main": "/cases/beste-bau/main-2.webp", "thumb": "/cases/beste-bau/thumb-2.webp" },
+      { "main": "/cases/beste-bau/main-3.webp", "thumb": "/cases/beste-bau/thumb-3.webp" },
+      { "main": "/cases/beste-bau/main-4.webp", "thumb": "/cases/beste-bau/thumb-4.webp" }
+    ]
+  },
+  {
+    "id": "marketer-ux",
+    "title": "Marketer UX — Agency Website Redesign",
+    "subtitle": "A digital agency website that I maintained, developed and technically owned throughout nearly three years of working with the company.",
+    "tags": [
+      "Webflow",
+      "JavaScript",
+      "GSAP",
+      "10+ CMS collections",
+      "60+ unique pages",
+      "Custom logic",
+      "Multi-step forms",
+      "SEO",
+      "Performance optimization"
+    ],
+    "description": "Implemented a major website redesign and provided nearly three years of ongoing development and technical support, including CMS architecture, custom interactions, multi-step forms, technical SEO and performance optimization.",
+    "liveUrl": "https://www.marketer-ux.com/",
+    "metrics": [
+      {
+        "value": "5–10 → ~80",
+        "label": "Mobile performance: before → after"
+      },
+      {
+        "value": "~50 → 95–100",
+        "label": "Desktop performance: before → after"
+      }
+    ],
+    "blocks": [
+      {
+        "title": "Overview",
+        "paragraphs": [
+          "I was the primary developer responsible for the website during my entire time at Marketer UX.",
+          "While the original website was not initially built by me, I implemented major parts of its redesign and continued developing, maintaining and optimizing the website over the following years.",
+          "My work covered development, CMS architecture, GSAP interactions, forms, technical SEO, performance optimization and ongoing technical support."
+        ]
+      },
+      {
+        "title": "Redesign Implementation",
+        "paragraphs": [
+          "During the redesign, I rebuilt and implemented several major parts of the website from the provided designs, including:"
+        ],
+        "items": [
+          "navigation",
+          "footer",
+          "two different case study templates",
+          "industry overview",
+          "individual industry pages",
+          "additional supporting components and sections"
+        ],
+        "closing": "I was responsible for translating the finished designs into responsive, production-ready Webflow implementations."
+      },
+      {
+        "title": "CMS Architecture",
+        "paragraphs": [
+          "I worked extensively with the website’s CMS architecture, improving existing structures and building new ones where needed.",
+          "The website included multiple interconnected content systems such as:"
+        ],
+        "items": [
+          "case studies",
+          "glossary",
+          "videos",
+          "testimonials",
+          "industry content",
+          "multi-reference relationships",
+          "reusable CMS-driven content"
+        ],
+        "closing": "A significant part of the work involved keeping these systems structured and maintainable as the website continued to grow."
+      },
+      {
+        "title": "Motion & Interactions",
+        "paragraphs": [
+          "I implemented GSAP-based motion throughout the redesign and ongoing development, including:"
+        ],
+        "items": [
+          "scroll-driven animations",
+          "text reveals",
+          "parallax",
+          "staggered animations",
+          "pinned interactions",
+          "marquees",
+          "custom transitions",
+          "interactive UI behaviour"
+        ]
+      },
+      {
+        "title": "Forms",
+        "paragraphs": [
+          "I developed custom JavaScript functionality around forms, including multi-step forms and additional form processing logic."
+        ]
+      },
+      {
+        "title": "Technical SEO",
+        "paragraphs": [
+          "I handled technical SEO work across the website, including:"
+        ],
+        "items": [
+          "structured data",
+          "canonical URLs",
+          "redirects",
+          "metadata",
+          "sitemap",
+          "semantic HTML",
+          "alt text",
+          "technical cleanup"
+        ]
+      },
+      {
+        "title": "Performance Optimization",
+        "paragraphs": [
+          "One of the largest technical improvements was website performance.",
+          "Before optimization: Mobile: 5–10. Desktop: ~50.",
+          "After optimization: Mobile: ~80. Desktop: 95–100.",
+          "The improvements included optimization of:"
+        ],
+        "items": [
+          "fonts",
+          "video loading",
+          "JavaScript and third-party scripts",
+          "images",
+          "general asset loading strategy"
+        ]
+      },
+      {
+        "title": "Long-term Ownership",
+        "paragraphs": [
+          "Beyond individual redesign tasks, I was responsible for the website’s ongoing development and support for nearly three years.",
+          "This included estimating tasks, discussing technical solutions with the team, implementing changes, debugging issues and maintaining the website as requirements evolved."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "main": "/cases/marketer-ux/main-0.webp",
+        "thumb": "/cases/marketer-ux/thumb-0.webp"
+      },
+      {
+        "main": "/cases/marketer-ux/main-1.webp",
+        "thumb": "/cases/marketer-ux/thumb-1.webp"
+      },
+      {
+        "main": "/cases/marketer-ux/main-2.webp",
+        "thumb": "/cases/marketer-ux/thumb-2.webp"
+      },
+      {
+        "main": "/cases/marketer-ux/main-3.webp",
+        "thumb": "/cases/marketer-ux/thumb-3.webp"
+      },
+      {
+        "main": "/cases/marketer-ux/main-4.webp",
+        "thumb": "/cases/marketer-ux/thumb-4.webp"
+      }
+    ]
+  },
+  {
     "id": "gotaris",
     "diagram": {
       "title": "How the platform works",
@@ -217,99 +456,89 @@ export const cases: CaseData[] = [
     ]
   },
   {
-    "id": "marketer-ux",
-    "title": "Marketer UX — Agency Website Redesign",
-    "subtitle": "A digital agency website that I maintained, developed and technically owned throughout nearly three years of working with the company.",
+    "id": "victory-zx",
+    "title": "Victory ZX — Industrial Corporate Website",
+    "subtitle": "A large corporate website for a German fire safety and industrial gas systems company with an extensive product catalog and technical content structure.",
     "tags": [
       "Webflow",
-      "JavaScript",
       "GSAP",
-      "10+ CMS collections",
-      "60+ unique pages",
-      "Custom logic",
-      "Multi-step forms",
-      "SEO",
-      "Performance optimization"
+      "Finsweet",
+      "International industrial group",
+      "20+ unique pages",
+      "3+ CMS collections",
+      "3 product catalogs",
+      "Product filtering"
     ],
-    "description": "Implemented a major website redesign and provided nearly three years of ongoing development and technical support, including CMS architecture, custom interactions, multi-step forms, technical SEO and performance optimization.",
-    "liveUrl": "https://www.marketer-ux.com/",
-    "metrics": [
-      {
-        "value": "5–10 → ~80",
-        "label": "Mobile performance: before → after"
-      },
-      {
-        "value": "~50 → 95–100",
-        "label": "Desktop performance: before → after"
-      }
-    ],
+    "description": "Built the website from scratch as the sole developer, including complex CMS architecture, three product systems, product filtering, custom JavaScript, GSAP interactions, multi-step forms and technical SEO.",
+    "liveUrl": "https://www.victoryzx.de/",
+    "metrics": [],
     "blocks": [
       {
         "title": "Overview",
         "paragraphs": [
-          "I was the primary developer responsible for the website during my entire time at Marketer UX.",
-          "While the original website was not initially built by me, I implemented major parts of its redesign and continued developing, maintaining and optimizing the website over the following years.",
-          "My work covered development, CMS architecture, GSAP interactions, forms, technical SEO, performance optimization and ongoing technical support."
+          "I built the website from scratch based on the provided design and was the sole developer responsible for the full technical implementation.",
+          "The project included a large CMS structure, multiple product catalogs, product filtering, custom JavaScript, GSAP interactions, multi-step forms, technical SEO and pre-launch preparation."
         ]
       },
       {
-        "title": "Redesign Implementation",
+        "title": "Product Architecture",
         "paragraphs": [
-          "During the redesign, I rebuilt and implemented several major parts of the website from the provided designs, including:"
+          "One of the main parts of the project was the CMS architecture for three different product systems:"
         ],
         "items": [
-          "navigation",
-          "footer",
-          "two different case study templates",
-          "industry overview",
-          "individual industry pages",
-          "additional supporting components and sections"
+          "fire extinguishers",
+          "gas cylinders",
+          "valves"
         ],
-        "closing": "I was responsible for translating the finished designs into responsive, production-ready Webflow implementations."
+        "closing": "Each product type required its own structured CMS setup, templates, references and technical specifications. The website also includes supporting CMS collections for authors, categories, blog content and other reusable content."
+      },
+      {
+        "title": "Product Filtering",
+        "paragraphs": [
+          "I implemented custom product filtering logic together with Finsweet to make large product catalogs easier to browse.",
+          "The filtering system works across technical product properties and structured CMS data."
+        ]
       },
       {
         "title": "CMS Architecture",
         "paragraphs": [
-          "I worked extensively with the website’s CMS architecture, improving existing structures and building new ones where needed.",
-          "The website included multiple interconnected content systems such as:"
+          "The project includes multiple interconnected CMS collections with reference and multi-reference relationships.",
+          "The architecture had to support:"
         ],
         "items": [
-          "case studies",
-          "glossary",
-          "videos",
-          "testimonials",
-          "industry content",
-          "multi-reference relationships",
-          "reusable CMS-driven content"
-        ],
-        "closing": "A significant part of the work involved keeping these systems structured and maintainable as the website continued to grow."
+          "products",
+          "product categories",
+          "technical specifications",
+          "authors",
+          "blog content",
+          "downloadable resources",
+          "reusable content structures"
+        ]
       },
       {
         "title": "Motion & Interactions",
         "paragraphs": [
-          "I implemented GSAP-based motion throughout the redesign and ongoing development, including:"
+          "I implemented GSAP and JavaScript interactions across the site, including:"
         ],
         "items": [
-          "scroll-driven animations",
-          "text reveals",
-          "parallax",
-          "staggered animations",
-          "pinned interactions",
+          "sliders",
           "marquees",
-          "custom transitions",
-          "interactive UI behaviour"
+          "hover interactions",
+          "reveal animations",
+          "navigation interactions",
+          "additional custom interface behaviour"
         ]
       },
       {
         "title": "Forms",
         "paragraphs": [
-          "I developed custom JavaScript functionality around forms, including multi-step forms and additional form processing logic."
+          "I implemented multi-step forms for product inquiries and lead generation."
         ]
       },
       {
         "title": "Technical SEO",
         "paragraphs": [
-          "I handled technical SEO work across the website, including:"
+          "I handled technical SEO across the project, including:"
         ],
         "items": [
           "structured data",
@@ -323,137 +552,69 @@ export const cases: CaseData[] = [
         ]
       },
       {
-        "title": "Performance Optimization",
+        "title": "Client Collaboration",
         "paragraphs": [
-          "One of the largest technical improvements was website performance.",
-          "Before optimization: Mobile: 5–10. Desktop: ~50.",
-          "After optimization: Mobile: ~80. Desktop: 95–100.",
-          "The improvements included optimization of:"
-        ],
-        "items": [
-          "fonts",
-          "video loading",
-          "JavaScript and third-party scripts",
-          "images",
-          "general asset loading strategy"
+          "I participated in client calls throughout the project and consulted on technical setup, implementation approaches and the best solutions for different requirements."
         ]
       },
       {
-        "title": "Long-term Ownership",
+        "title": "Pre-launch & QA",
         "paragraphs": [
-          "Beyond individual redesign tasks, I was responsible for the website’s ongoing development and support for nearly three years.",
-          "This included estimating tasks, discussing technical solutions with the team, implementing changes, debugging issues and maintaining the website as requirements evolved."
+          "I handled technical QA and pre-launch preparation across the website, including responsive testing, CMS validation and final production checks."
+        ]
+      },
+      {
+        "title": "Development",
+        "paragraphs": [
+          "My responsibilities included:"
+        ],
+        "items": [
+          "Webflow development from scratch",
+          "CMS architecture",
+          "three product CMS systems",
+          "reference and multi-reference structures",
+          "product templates",
+          "product filtering",
+          "custom JavaScript",
+          "Finsweet",
+          "GSAP animations",
+          "sliders and marquees",
+          "hover interactions",
+          "multi-step forms",
+          "responsive development",
+          "technical SEO",
+          "QA",
+          "pre-launch preparation",
+          "client communication and technical consulting"
         ]
       }
     ],
     "images": [
       {
-        "main": "/cases/marketer-ux/main-0.webp",
-        "thumb": "/cases/marketer-ux/thumb-0.webp"
+        "main": "/cases/victory-zx/main-0.webp",
+        "thumb": "/cases/victory-zx/thumb-0.webp"
       },
       {
-        "main": "/cases/marketer-ux/main-1.webp",
-        "thumb": "/cases/marketer-ux/thumb-1.webp"
+        "main": "/cases/victory-zx/main-1.webp",
+        "thumb": "/cases/victory-zx/thumb-1.webp"
       },
       {
-        "main": "/cases/marketer-ux/main-2.webp",
-        "thumb": "/cases/marketer-ux/thumb-2.webp"
+        "main": "/cases/victory-zx/main-2.webp",
+        "thumb": "/cases/victory-zx/thumb-2.webp"
       },
       {
-        "main": "/cases/marketer-ux/main-3.webp",
-        "thumb": "/cases/marketer-ux/thumb-3.webp"
+        "main": "/cases/victory-zx/main-3.webp",
+        "thumb": "/cases/victory-zx/thumb-3.webp"
       },
       {
-        "main": "/cases/marketer-ux/main-4.webp",
-        "thumb": "/cases/marketer-ux/thumb-4.webp"
-      }
-    ]
-  },
-  {
-    "id": "beste-bau",
-    "title": "Beste Bau — Real Estate Platform",
-    "subtitle": "A real estate website built from scratch in Webflow, with structured CMS listings, property filtering, GSAP interactions and technical SEO.",
-    "tags": [
-      "Webflow",
-      "CMS listings",
-      "Property filtering",
-      "GSAP",
-      "Multi-step forms",
-      "SEO"
-    ],
-    "description": "Built a real estate website from scratch with a structured CMS for property listings, advanced property filtering, GSAP interactions, multi-step forms, technical SEO and pre-launch optimization.",
-    "liveUrl": "https://www.bestebau.de/",
-    "metrics": [],
-    "blocks": [
-      {
-        "title": "Overview",
-        "paragraphs": [
-          "I built the website from scratch based on the provided design and was responsible for the full technical implementation.",
-          "The project combines CMS structures for property listings, property filtering, custom animations, multi-step forms, technical SEO and pre-launch preparation."
-        ]
-      },
-      {
-        "title": "CMS Architecture",
-        "paragraphs": [
-          "I worked with multiple CMS collections and structured content systems for property listings and other dynamic content.",
-          "I was responsible for building and maintaining the CMS architecture required for the real estate data and its relationships."
-        ]
-      },
-      {
-        "title": "Property Filtering",
-        "paragraphs": [
-          "I implemented advanced property filtering using Finsweet Filters across the real estate interfaces."
-        ]
-      },
-      {
-        "title": "Motion & Interactions",
-        "paragraphs": [
-          "I implemented GSAP interactions including:"
-        ],
-        "items": [
-          "navbar animations",
-          "scroll-based transitions",
-          "color changes",
-          "reveal animations",
-          "interface transitions"
-        ]
-      },
-      {
-        "title": "Forms",
-        "paragraphs": [
-          "I also implemented multi-step forms for lead generation and project inquiries."
-        ]
-      },
-      {
-        "title": "Technical SEO",
-        "paragraphs": [
-          "I handled technical SEO work including:"
-        ],
-        "items": [
-          "structured data",
-          "canonical URLs",
-          "redirects",
-          "metadata",
-          "sitemap setup",
-          "semantic HTML",
-          "alt text",
-          "technical cleanup"
-        ]
-      },
-      {
-        "title": "Performance & Pre-launch",
-        "paragraphs": [
-          "I worked on performance optimization and technical pre-launch preparation, including asset, script and page-load optimization."
-        ]
+        "main": "/cases/victory-zx/main-4.webp",
+        "thumb": "/cases/victory-zx/thumb-4.webp"
       }
     ],
-    "images": [
-      { "main": "/cases/beste-bau/main-0.webp", "thumb": "/cases/beste-bau/thumb-0.webp" },
-      { "main": "/cases/beste-bau/main-1.webp", "thumb": "/cases/beste-bau/thumb-1.webp" },
-      { "main": "/cases/beste-bau/main-2.webp", "thumb": "/cases/beste-bau/thumb-2.webp" },
-      { "main": "/cases/beste-bau/main-3.webp", "thumb": "/cases/beste-bau/thumb-3.webp" },
-      { "main": "/cases/beste-bau/main-4.webp", "thumb": "/cases/beste-bau/thumb-4.webp" }
-    ]
+    "about": {
+      "label": "About the company",
+      "text": "Victory ZX is an international industrial group from Germany, specialising in fire safety and industrial gas systems. Its range covers fire extinguishers, gas cylinders and valves, backed by an extensive technical product catalog."
+    }
   },
   {
     "id": "immobest",
@@ -655,167 +816,6 @@ export const cases: CaseData[] = [
           "row": 2
         }
       ]
-    }
-  },
-  {
-    "id": "victory-zx",
-    "title": "Victory ZX — Industrial Corporate Website",
-    "subtitle": "A large corporate website for a German fire safety and industrial gas systems company with an extensive product catalog and technical content structure.",
-    "tags": [
-      "Webflow",
-      "GSAP",
-      "Finsweet",
-      "International industrial group",
-      "20+ unique pages",
-      "3+ CMS collections",
-      "3 product catalogs",
-      "Product filtering"
-    ],
-    "description": "Built the website from scratch as the sole developer, including complex CMS architecture, three product systems, product filtering, custom JavaScript, GSAP interactions, multi-step forms and technical SEO.",
-    "liveUrl": "https://www.victoryzx.de/",
-    "metrics": [],
-    "blocks": [
-      {
-        "title": "Overview",
-        "paragraphs": [
-          "I built the website from scratch based on the provided design and was the sole developer responsible for the full technical implementation.",
-          "The project included a large CMS structure, multiple product catalogs, product filtering, custom JavaScript, GSAP interactions, multi-step forms, technical SEO and pre-launch preparation."
-        ]
-      },
-      {
-        "title": "Product Architecture",
-        "paragraphs": [
-          "One of the main parts of the project was the CMS architecture for three different product systems:"
-        ],
-        "items": [
-          "fire extinguishers",
-          "gas cylinders",
-          "valves"
-        ],
-        "closing": "Each product type required its own structured CMS setup, templates, references and technical specifications. The website also includes supporting CMS collections for authors, categories, blog content and other reusable content."
-      },
-      {
-        "title": "Product Filtering",
-        "paragraphs": [
-          "I implemented custom product filtering logic together with Finsweet to make large product catalogs easier to browse.",
-          "The filtering system works across technical product properties and structured CMS data."
-        ]
-      },
-      {
-        "title": "CMS Architecture",
-        "paragraphs": [
-          "The project includes multiple interconnected CMS collections with reference and multi-reference relationships.",
-          "The architecture had to support:"
-        ],
-        "items": [
-          "products",
-          "product categories",
-          "technical specifications",
-          "authors",
-          "blog content",
-          "downloadable resources",
-          "reusable content structures"
-        ]
-      },
-      {
-        "title": "Motion & Interactions",
-        "paragraphs": [
-          "I implemented GSAP and JavaScript interactions across the site, including:"
-        ],
-        "items": [
-          "sliders",
-          "marquees",
-          "hover interactions",
-          "reveal animations",
-          "navigation interactions",
-          "additional custom interface behaviour"
-        ]
-      },
-      {
-        "title": "Forms",
-        "paragraphs": [
-          "I implemented multi-step forms for product inquiries and lead generation."
-        ]
-      },
-      {
-        "title": "Technical SEO",
-        "paragraphs": [
-          "I handled technical SEO across the project, including:"
-        ],
-        "items": [
-          "structured data",
-          "canonical URLs",
-          "redirects",
-          "metadata",
-          "sitemap",
-          "semantic HTML",
-          "alt text",
-          "technical cleanup"
-        ]
-      },
-      {
-        "title": "Client Collaboration",
-        "paragraphs": [
-          "I participated in client calls throughout the project and consulted on technical setup, implementation approaches and the best solutions for different requirements."
-        ]
-      },
-      {
-        "title": "Pre-launch & QA",
-        "paragraphs": [
-          "I handled technical QA and pre-launch preparation across the website, including responsive testing, CMS validation and final production checks."
-        ]
-      },
-      {
-        "title": "Development",
-        "paragraphs": [
-          "My responsibilities included:"
-        ],
-        "items": [
-          "Webflow development from scratch",
-          "CMS architecture",
-          "three product CMS systems",
-          "reference and multi-reference structures",
-          "product templates",
-          "product filtering",
-          "custom JavaScript",
-          "Finsweet",
-          "GSAP animations",
-          "sliders and marquees",
-          "hover interactions",
-          "multi-step forms",
-          "responsive development",
-          "technical SEO",
-          "QA",
-          "pre-launch preparation",
-          "client communication and technical consulting"
-        ]
-      }
-    ],
-    "images": [
-      {
-        "main": "/cases/victory-zx/main-0.webp",
-        "thumb": "/cases/victory-zx/thumb-0.webp"
-      },
-      {
-        "main": "/cases/victory-zx/main-1.webp",
-        "thumb": "/cases/victory-zx/thumb-1.webp"
-      },
-      {
-        "main": "/cases/victory-zx/main-2.webp",
-        "thumb": "/cases/victory-zx/thumb-2.webp"
-      },
-      {
-        "main": "/cases/victory-zx/main-3.webp",
-        "thumb": "/cases/victory-zx/thumb-3.webp"
-      },
-      {
-        "main": "/cases/victory-zx/main-4.webp",
-        "thumb": "/cases/victory-zx/thumb-4.webp"
-      }
-    ],
-    "about": {
-      "label": "About the company",
-      "text": "Victory ZX is an international industrial group from Germany, specialising in fire safety and industrial gas systems. Its range covers fire extinguishers, gas cylinders and valves, backed by an extensive technical product catalog."
     }
   },
   {
